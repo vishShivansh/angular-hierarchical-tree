@@ -1,0 +1,6 @@
+<ul *ngIf="treeEntries.length > 0">
+    <li *ngFor="let entry of treeEntries">
+        <span>{{entry[0]}}</span>
+        <app-tree-view *ngIf="hasChildren(entry[0])" [treeData]="treeData" [currentNode]="entry[0]"></app-tree-view>
+    </li>
+</ul>

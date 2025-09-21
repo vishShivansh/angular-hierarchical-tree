@@ -1,0 +1,24 @@
+ul {
+  list-style: none;
+  padding-left: 20px;
+  margin: 0;
+
+  li {
+    margin-bottom: 1px;
+    padding: 4px 4px;
+    position: relative;
+
+    &::before {
+      content: "-";
+      margin-right: 1px;
+    }
+
+    ul {
+      margin-top: 2px;
+    }
+
+    span {
+      font-weight: 500;
+    }
+  }
+}
